@@ -1,2 +1,2 @@
 # Portfolio-roz
-My Portfolio
+My Portfolio built only on HTML, CSS.
